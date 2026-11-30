@@ -1,3 +1,5 @@
+When reporting bugs check the [known issues page](known_issues.md) first. Then if your issue has not already been reported, [report it here](https://github.com/RS3-Dev/AdvancedBankSearch/issues).
+
 # Advanced Bank Search
 
 Search your RuneScape bank with RuneQL, build visual queries, and organize saved searches into folders. The search interface lives in Bank Core’s bank sidebar.
